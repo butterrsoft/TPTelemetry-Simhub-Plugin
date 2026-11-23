@@ -37,6 +37,8 @@ The list of titles this plugin currently works with is:
 ## Notes
 Emulators and launchers change as they update, and this may break the plugin. If you get games you want running, save a working copy of your TP folder somewhere so you can go back to it!
 
+If the main Simhub volume slider isn't working, go into Sound Outputs, then Output Tuning, and select Generated Sound Gain.
+
 Flycast needs digital outputs on, and any FFB-plugin files removed from the Flycast directory. (Digital outputs also provide FFB which will crash the emu).
 
 Supermodel needs the -outputs=net commandline option. Or, under misc in the GUI set the outputs to Network.
