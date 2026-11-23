@@ -35,7 +35,7 @@ The list of titles this plugin currently works with is:
 - Sega Touring Car Championship
 
 ## Notes
-Emulators and launchers change as they update, and this may break the plugin. If you get games you want running, save a working copy of your TP folder somewhere!
+Emulators and launchers change as they update, and this may break the plugin. If you get games you want running, save a working copy of your TP folder somewhere so you can go back to it!
 
 Flycast needs digital outputs on, and any FFB-plugin files removed from the Flycast directory. (Digital outputs also provide FFB which will crash the emu).
 
