@@ -10,17 +10,21 @@ Download the latest release, unpack, and follow the [setup tutorial](https://you
 The list of titles this plugin currently works with is:
 ### TP
 - BG4JP - BG4 Tuned
-- Grid
+- Grid Arcade
 - GTI Club Supermini Festa
 - Initial D 6
 - Initial D Zero v2.3
+- IDTA s3
+- IDTA s5 (maybe)
 - MKDX 118
 - MKDX USA
-- Outrun 2 SP SDX
+- Outrun 2 SP SDX (old or new should work)
 - Sega Rally 3
 - SWDC
 - WMMT3DX+
 - WMMT5DX+
+- WMMT6RR
+- WMMT6RR+ (maybe)
 
 ### Flycast (v2.7-1-g44e4c7b50 from 19/8/26)
 - Initial D 3	
@@ -33,6 +37,12 @@ The list of titles this plugin currently works with is:
 - Daytona USA
 - Sega Rally
 - Sega Touring Car Championship
+
+### MAME (v0.251)
+- F1 Super Lap
+- Outrun
+- Outrunners
+- Virtua Racing
 
 ## Notes
 Emulators and launchers change as they update, and this may break the plugin. If you get games you want running, save a working copy of your TP folder somewhere so you can go back to it!
@@ -54,4 +64,4 @@ Without USBPcap, Outrun2 and BG4JP do not get some extra effects (and only Logit
 You can add custom games to the plugin, but it does require work. The short version is that you find base addresses or stable pointers to game values you want (speed, revs, gears) and then add them. You can also import CheatEngine tables like you would a game profile. And then possibly use the USBPcap function to capture FFB that is sent to your wheel to create further Simhub properties. I hope to expand this section with a how-to or how-to-help soon!
 
 ## Thanks
-Thanks to the TP team, Flyinghead, The Supermodel Team, Elsemi, SailorSat, MasterRaver, Boomslang, MightyMike, and all the other excellent devs out there without whose work this project would be pointless. Please consider supporting them.
+Thanks to the TP team, Flyinghead, The Supermodel Team, Elsemi, SailorSat, MasterRaver, Boomslang, MightyMike, and all the other excellent devs out there without whose work this project would be pointless. Please consider supporting them. Seriously. All I'm doing is gruntwork; they're the real workhorses and deserve your gratitude.
