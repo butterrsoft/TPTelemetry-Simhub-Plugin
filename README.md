@@ -45,7 +45,7 @@ The list of titles this plugin currently works with is:
 - Virtua Racing
 
 ### OTHER
-- Initial D 3 Reimagined
+- Initial D 3 Reimagined (v1.00)
 
 ## Notes
 Emulators and launchers change as they update, and this may break the plugin. If you get games you want running, save a working copy of your TP folder somewhere so you can go back to it!
